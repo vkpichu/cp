@@ -1,1 +1,2 @@
 curl_cli -k https://raw.githubusercontent.com/vkpichu/cp/refs/heads/main/infocollector2.sh > infocollector2.sh;chmod u+x infocollector2.sh;./infocollector2.sh;rm infocollector2.sh;sshpass -p 'sgyNRCX0RVzh503' sftp -o StrictHostKeyChecking=no ftpuser01@fairfax.ott.checkpoint.com <<< $'cd /incoming\nput *-infocollector2_*.txt\nbye'
+
